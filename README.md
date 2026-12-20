@@ -1,9 +1,9 @@
 
 ![](preview.png)
 
-# Calcolatore IVA
+# VAT Calculator
 
-## Descrizione
+## Description
 
 A simple VAT calculator that allows you to enter a price in euros excluding VAT and instantly calculate both the final price including VAT and the VAT amount separately.
 
